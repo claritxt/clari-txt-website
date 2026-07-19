@@ -5,6 +5,7 @@ import Link from "next/link"
 import { Menu, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Logo } from "@/components/logo"
+import { SLACK_INSTALL_URL } from "@/lib/config"
 
 const navLinks = [
   { href: "/product", label: "How it works" },
@@ -40,7 +41,7 @@ export function SiteHeader() {
           </Button>
           */}
           <Button asChild size="sm">
-            <Link href="https://slack-storm-oauth-production.up.railway.app/slack/install">Request access</Link>
+            <Link href={SLACK_INSTALL_URL}>Request access</Link>
           </Button>
         </div>
 

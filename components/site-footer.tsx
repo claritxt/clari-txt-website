@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { Mail, Globe, MessageCircle } from "lucide-react"
 import { Logo } from "@/components/logo"
+import { SLACK_INSTALL_URL } from "@/lib/config"
 
 const columns = [
   {
@@ -15,7 +16,7 @@ const columns = [
     title: "Company",
     links: [
       { href: "/contact", label: "Contact" },
-      { href: "https://slack-storm-oauth-production.up.railway.app/slack/install", label: "Request access" },
+      { href: SLACK_INSTALL_URL, label: "Request access" },
       { href: "/contact", label: "Support" },
     ],
   },

@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { SLACK_INSTALL_URL } from "@/lib/config"
 
 export function Cta() {
   return (
@@ -27,7 +28,7 @@ export function Cta() {
             </p>
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
               <Button asChild size="lg">
-                <Link href="https://slack-storm-oauth-production.up.railway.app/slack/install" className="inline-flex items-center gap-2 whitespace-nowrap">
+                <Link href={SLACK_INSTALL_URL} className="inline-flex items-center gap-2 whitespace-nowrap">
                   Request access
                   <ArrowRight className="h-4 w-4 shrink-0" />
                 </Link>
